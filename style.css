@@ -1,0 +1,358 @@
+:root {
+    --navy: #102b49;
+    --blue: #2563eb;
+    --background: #f0f4f8;
+    --text: #1e293b;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: var(--background);
+    color: var(--text);
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* Navigation Bar */
+
+.main-navbar {
+    background: var(--navy);
+    padding: 18px 0;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.12);
+}
+
+.navbar-brand {
+    font-size: 23px;
+    letter-spacing: 0.5px;
+}
+
+/* Student Profile */
+
+.student-card {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    background: white;
+    padding: 28px;
+    border-radius: 14px;
+    border-left: 5px solid var(--blue);
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.06);
+}
+
+.student-avatar {
+    width: 85px;
+    height: 85px;
+    min-width: 85px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #102b49, #2563eb);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.student-card h4 {
+    color: var(--navy);
+}
+
+.student-card .badge {
+    padding: 9px 13px;
+    margin-top: 8px;
+    font-weight: 500;
+}
+
+/* Schedule Cards */
+
+.schedule-card {
+    background: white;
+    padding: 26px;
+    border-radius: 14px;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.06);
+}
+
+.schedule-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 24px;
+}
+
+.schedule-card h3 {
+    color: var(--navy);
+    font-size: 23px;
+}
+
+/* Weekly Timetable */
+
+.schedule-table {
+    min-width: 1050px;
+    margin-bottom: 0;
+}
+
+.schedule-table thead th {
+    background: var(--navy);
+    color: white;
+    font-size: 13px;
+    padding: 18px 8px;
+    vertical-align: middle;
+}
+
+.schedule-table tbody th {
+    background: #f8fafc;
+    color: var(--navy);
+    font-size: 14px;
+    min-width: 110px;
+}
+
+.schedule-table tbody th small {
+    font-weight: normal;
+    color: #64748b;
+}
+
+.schedule-table td {
+    height: 78px;
+    vertical-align: middle;
+    font-size: 13px;
+}
+
+.subject {
+    font-weight: 700;
+    line-height: 1.8;
+    transition: filter 0.2s ease;
+}
+
+.subject:hover {
+    filter: brightness(0.94);
+}
+
+/* Subject Colours */
+
+.schedule-table .web {
+    background-color: #dbeafe;
+    color: #1e40af;
+}
+
+.schedule-table .fcc {
+    background-color: #fef3c7;
+    color: #92400e;
+}
+
+.schedule-table .python {
+    background-color: #dcfce7;
+    color: #166534;
+}
+
+.schedule-table .maths {
+    background-color: #ede9fe;
+    color: #5b21b6;
+}
+
+.schedule-table .mentor {
+    background-color: #fce7f3;
+    color: #9d174d;
+}
+
+.schedule-table .cds {
+    background-color: #cffafe;
+    color: #155e75;
+}
+
+.schedule-table .de {
+    background-color: #fee2e2;
+    color: #991b1b;
+}
+
+.schedule-table .beee {
+    background-color: #ffedd5;
+    color: #9a3412;
+}
+
+.schedule-table .free {
+    background-color: #f8fafc;
+    color: #94a3b8;
+    font-weight: 400;
+}
+
+.schedule-table .lunch {
+    background-color: #e2e8f0;
+    color: #475569;
+    font-weight: bold;
+    letter-spacing: 1px;
+    line-height: 2;
+}
+
+/* Daily Schedule */
+
+.day-select {
+    width: 180px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    padding: 10px 14px;
+}
+
+.table-dark {
+    --bs-table-bg: #102b49;
+    --bs-table-color: white;
+}
+
+.table th,
+.table td {
+    padding: 14px;
+}
+
+.table {
+    border-color: #e2e8f0;
+}
+
+/* Buttons */
+
+.btn-primary {
+    background: var(--blue);
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: background 0.2s ease;
+}
+
+.btn-primary:hover {
+    background: #1d4ed8;
+}
+
+/* Additional Session */
+
+.alert-info {
+    background: #eff6ff;
+    border: 1px solid #bfdbfe;
+    color: #1e40af;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+/* Footer */
+
+.main-footer {
+    background: var(--navy);
+    color: white;
+    padding: 30px 15px;
+    margin-top: 35px;
+}
+
+.main-footer h5 {
+    font-weight: bold;
+    letter-spacing: 1.5px;
+}
+
+.main-footer p,
+.main-footer small {
+    color: #cbd5e1;
+}
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+
+    .navbar-brand {
+        font-size: 18px;
+    }
+
+    .navbar-text {
+        display: none;
+    }
+
+    .student-card {
+        padding: 20px;
+        gap: 15px;
+    }
+
+    .student-avatar {
+        width: 60px;
+        height: 60px;
+        min-width: 60px;
+        font-size: 22px;
+    }
+
+    .student-card h4 {
+        font-size: 18px;
+    }
+
+    .student-card p {
+        font-size: 13px;
+    }
+
+    .schedule-card {
+        padding: 16px;
+    }
+
+    .schedule-card h3 {
+        font-size: 20px;
+    }
+
+    .schedule-header {
+        align-items: flex-start;
+    }
+
+    .day-select {
+        width: 100%;
+    }
+
+    .table {
+        font-size: 13px;
+    }
+}
+
+/* Print Layout */
+
+@media print {
+
+    @page {
+        size: A4 landscape;
+        margin: 10mm;
+    }
+
+    body {
+        background: white;
+        print-color-adjust: exact;
+        -webkit-print-color-adjust: exact;
+    }
+
+    .main-navbar,
+    .btn,
+    .day-select {
+        display: none !important;
+    }
+
+    .student-card,
+    .schedule-card {
+        box-shadow: none;
+        border: 1px solid #ddd;
+        break-inside: avoid;
+    }
+
+    .container {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .table-responsive {
+        overflow: visible;
+    }
+
+    .schedule-table {
+        min-width: 0;
+        width: 100%;
+    }
+
+    .schedule-table th,
+    .schedule-table td {
+        font-size: 10px;
+        padding: 6px;
+    }
+}
